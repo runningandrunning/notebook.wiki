@@ -5,3 +5,11 @@
 * null和undefined的是相等的；
 * 如果有一个操作值是NaN，则相等操作符返回false，而不相等操作符返回true；（如果两个操作值都是NaN，相等操作符也返回false，因为按规则NaN不等于NaN）
 * 如果两个操作数都是对象，则比较它们是不是同一个对象。如果两个操作数都指向同一个对象，则相等操作符返回true，否则返回false；
+调用Boolean（）函数转化，以下是转化规则：
+数据类型| 转换为true的值 | 转换为false的值
+|-------|------|-------|
+Boolean | true  | false
+String | 任何非空字符串 | “”空字符串
+Number | 任何非0数字值（包括无穷大）  | 0和NaN
+Object | 任何对象 | null 
+Undefined | -- | undefined
